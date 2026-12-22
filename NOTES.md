@@ -1,7 +1,9 @@
-PolyFox Portuguese 1.0.1 ties PolyFox Portuguese into TorusApps.com.
+PolyFox Portuguese 1.0.2
 
-- Check for updates, the website and More apps now open torusapps.com in your browser. PolyFox still has no internet permission.
-- About and privacy adds the privacy policy, hello@torusapps.com and Developed by Jonathan Jackson.
-- A new 2-second opening screen, and Android 12+ opens on PolyFox's own colours with no white flash.
+- Backups are checked before they are saved and can be larger, and a restore shows whose progress it will replace.
+- Lessons, exams, stories and conversations keep their place when the screen turns.
+- The final pair in a matching question always counts, and skipping everything no longer earns XP or a streak.
+- The microphone is released as soon as you leave, type an answer or are interrupted, and Settings can turn off automatic speech.
+- Speaking checks ask you to try again if the end of the sentence is missing, and wrong numbers are no longer passed as a typing slip.
 
 Installs over the earlier version and keeps everything.
